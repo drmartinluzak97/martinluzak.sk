@@ -36,6 +36,14 @@ export const SEARCH_ITEMS: SearchItem[] = [
     keywords: ["portfolio", "work", "apps", "code", "side projects"],
   },
   {
+    id: "app-dishes-before-kisses",
+    title: "Dishes Before Kisses",
+    description: "Rom-com web game: a messy and a tidy partner share one apartment for 14 days",
+    category: "Navigation",
+    href: "/apps#dishes-before-kisses",
+    keywords: ["dishes before kisses", "game", "hra", "web game", "rom-com", "life sim", "simulator", "mess", "tid", "upratovanie"],
+  },
+  {
     id: "app-pendler",
     title: "Pendler",
     description: "Guide for commuters between Slovakia and AT, CZ, HU, PL, UA – taxes, insurance, net salary, offices",

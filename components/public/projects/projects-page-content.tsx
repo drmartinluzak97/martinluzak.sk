@@ -21,6 +21,7 @@ import { useLanguage } from "@/components/language-context";
 import { PROJECTS_DATA } from "@/lib/i18n/dictionaries/projects-data";
 import { Time2GoCard } from "@/components/public/projects/time2go-card";
 import { PendlerCard } from "@/components/public/projects/pendler-card";
+import { DishesBeforeKissesCard } from "@/components/public/projects/dishes-before-kisses-card";
 import { InspirationCard } from "@/components/public/projects/inspiration-card";
 import { DiatyrnaviaCard } from "@/components/public/projects/diatyrnavia-card";
 
@@ -142,7 +143,10 @@ export function ProjectsPageContent() {
               </p>
             </div>
 
-            {/* NEW APP: Pendler (first item) */}
+            {/* NEW GAME: Dishes Before Kisses (first item) */}
+            <DishesBeforeKissesCard />
+
+            {/* APP: Pendler */}
             <PendlerCard />
 
             {/* WEB: Inspiration – daily quote by a team of AI agents (second item) */}
