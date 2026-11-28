@@ -4,6 +4,7 @@ import Image from "next/image";
 import { ExternalLink, Heart } from "lucide-react";
 import { useLanguage } from "@/components/language-context";
 import { DBK_DATA, DBK_PREVIEW, DBK_URL } from "@/lib/i18n/dictionaries/dishes-before-kisses-data";
+import { DishesBeforeKissesAndroidButton } from "@/components/public/projects/dishes-before-kisses-android";
 
 const TECH = ["HTML5", "JavaScript", "SVG", "CSS", "Vercel"];
 
@@ -84,6 +85,7 @@ export function DishesBeforeKissesCard() {
               <span>{d.playBtn}</span>
               <ExternalLink className="h-3.5 w-3.5" />
             </a>
+            <DishesBeforeKissesAndroidButton />
           </div>
         </div>
       </div>
