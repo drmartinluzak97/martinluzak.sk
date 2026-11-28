@@ -44,6 +44,14 @@ export const SEARCH_ITEMS: SearchItem[] = [
     keywords: ["pendler", "commuter", "cross-border", "work abroad", "dochádzanie", "práca v zahraničí", "čistá mzda", "rakúsko"],
   },
   {
+    id: "app-inspiration",
+    title: "Inspiration",
+    description: "Daily quote picked, verified and translated by a team of AI agents (Claude)",
+    category: "Navigation",
+    href: "/apps#inspiration",
+    keywords: ["inspiration", "quote", "citát", "ai agents", "agenti", "claude", "motivation", "motivácia"],
+  },
+  {
     id: "app-time2go",
     title: "time2go",
     description: "Public transport journey planner for Central Europe (SK, CZ, HU, PL, AT)",
