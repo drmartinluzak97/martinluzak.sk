@@ -4,11 +4,11 @@ import type { Metadata } from "next";
 const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://martinluzak.sk';
 
 export const metadata: Metadata = {
-  title: "Projects",
+  title: "Apps",
   description: "Explore open source projects, experiments, and tools. From web applications to systems programming, dive into the code.",
   keywords: ["open source", "projects", "web development", "systems programming", "experiments"],
   openGraph: {
-    title: "Projects — Martin Lužák",
+    title: "Apps — Martin Lužák",
     description: "Explore open source projects, experiments, and tools.",
     url: `${baseUrl}/apps`,
     type: "website",
@@ -17,13 +17,13 @@ export const metadata: Metadata = {
         url: `${baseUrl}/og-image-projects.png`,
         width: 1200,
         height: 630,
-        alt: "Martin Lužák Projects",
+        alt: "Martin Lužák Apps",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Projects — Martin Lužák",
+    title: "Apps — Martin Lužák",
     description: "Explore open source projects, experiments, and tools.",
     images: [`${baseUrl}/og-image-projects.png`],
   },

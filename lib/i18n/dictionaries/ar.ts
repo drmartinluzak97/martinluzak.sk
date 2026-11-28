@@ -4,7 +4,7 @@ export const ar: PortfolioDictionary = {
   "nav": {
     "home": "الرئيسية",
     "about": "نبذة عني",
-    "projects": "أعمالي",
+    "projects": "التطبيقات",
     "blog": "المدونة",
     "notes": "الملاحظات",
     "certificates": "الشهادات",

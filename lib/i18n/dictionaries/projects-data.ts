@@ -88,7 +88,7 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
   en: {
     header: {
       badge: "Portfolio & Impact",
-      title: "My Successful Projects",
+      title: "Apps",
       description: "A showcase of enterprise IT troubleshooting, high-impact non-profit platforms, educational video production, and modern web applications.",
     },
     tabs: {
@@ -99,8 +99,8 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
     },
     pillar1: {
       badge: "Pillar 01 • Flagship Web Platform",
-      title: "Web Platforms & Civic Innovation",
-      subtitle: "Independent digital utilities and open-access software engineered for global scale, high reliability, and real human impact.",
+      title: "Apps, Websites & Games",
+      subtitle: "My own tools, designed and built from scratch, from timetables and guides to games.",
       featuredBadge: "Featured Platform",
       nomineeBadge: "🏆 WSA 2026 Nominee",
       languagesBadge: "101 Languages • 252 Regions",
@@ -218,7 +218,7 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
   sk: {
     header: {
       badge: "Portfólio a Dopad",
-      title: "Moje Úspešné Projekty",
+      title: "Aplikácie",
       description: "Prehľad riešení podnikovej IT infraštruktúry, neziskových platforiem s globálnym dosahom, tvorby edukačných videí a moderných webových aplikácií.",
     },
     tabs: {
@@ -229,8 +229,8 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
     },
     pillar1: {
       badge: "Oblasť 01 • Vlajková webová platforma",
-      title: "Webové platformy a občianska inovácia",
-      subtitle: "Nezávislé digitálne nástroje a open-access softvér vyvinutý pre globálny rozsah, vysokú spoľahlivosť a reálny ľudský dopad.",
+      title: "Aplikácie, weby a hry",
+      subtitle: "Vlastné nástroje, ktoré som navrhol a vyvinul, od cestovných poriadkov a sprievodcov až po hry.",
       featuredBadge: "Vlajkový projekt",
       nomineeBadge: "🏆 WSA 2026 Nominácia",
       languagesBadge: "101 jazykov • 252 regiónov",
@@ -348,7 +348,7 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
   de: {
     header: {
       badge: "Portfolio & Wirkung",
-      title: "Meine erfolgreichen Projekte",
+      title: "Apps",
       description: "Ein Überblick über IT-Infrastrukturprojekte, globale Non-Profit-Plattformen, Lehrvideoproduktionen und moderne Webanwendungen.",
     },
     tabs: {
@@ -359,8 +359,8 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
     },
     pillar1: {
       badge: "Säule 01 • Flaggschiff-Webplattform",
-      title: "Webplattformen & Bürgernahe Innovation",
-      subtitle: "Unabhängige digitale Tools und Open-Access-Software für weltweite Skalierung, hohe Zuverlässigkeit und echte menschliche Wirkung.",
+      title: "Apps, Websites & Spiele",
+      subtitle: "Eigene Tools, selbst entworfen und entwickelt, von Fahrplänen und Ratgebern bis hin zu Spielen.",
       featuredBadge: "Flaggschiff-Projekt",
       nomineeBadge: "🏆 WSA 2026 Nominiert",
       languagesBadge: "101 Sprachen • 252 Regionen",
@@ -478,7 +478,7 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
   ja: {
     header: {
       badge: "実績 & インパクト",
-      title: "成功プロジェクト事例",
+      title: "アプリ",
       description: "エンタープライズIT運用、高信頼性非営利プラットフォーム、教育動画制作、モダンWeb開発の実績紹介。",
     },
     tabs: {
@@ -489,8 +489,8 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
     },
     pillar1: {
       badge: "領域 01 • フラッグシップWebプラットフォーム",
-      title: "Webプラットフォーム & 市民イノベーション",
-      subtitle: "グローバル規模、高可用性、そして真の人間的インパクトのために設計されたオープンアクセスソフトウェア。",
+      title: "アプリ・Webサイト・ゲーム",
+      subtitle: "時刻表やガイドからゲームまで、自分で設計・開発したオリジナルのツール。",
       featuredBadge: "注目プラットフォーム",
       nomineeBadge: "🏆 WSA 2026 ノミネート",
       languagesBadge: "101言語 • 252地域",
@@ -608,7 +608,7 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
   fr: {
     header: {
       badge: "Portfolio & Impact",
-      title: "Mes projets réussis",
+      title: "Applications",
       description: "Une vitrine de solutions informatiques d'entreprise, de plateformes non lucratives à fort impact, de vidéos pédagogiques et d'applications web modernes.",
     },
     tabs: {
@@ -619,8 +619,8 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
     },
     pillar1: {
       badge: "Pilier 01 • Plateforme Web Phare",
-      title: "Plateformes Web & Innovation Civique",
-      subtitle: "Outils numériques indépendants et logiciels libres conçus pour une portée mondiale et un impact humain direct.",
+      title: "Applications, sites web & jeux",
+      subtitle: "Mes propres outils, conçus et développés de A à Z, des horaires et guides jusqu'aux jeux.",
       featuredBadge: "Projet Phare",
       nomineeBadge: "🏆 Nominé WSA 2026",
       languagesBadge: "101 Langues • 252 Régions",
@@ -738,7 +738,7 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
   ar: {
     header: {
       badge: "معرض الأعمال والأثر",
-      title: "مشاريعي الناجحة",
+      title: "التطبيقات",
       description: "استعراض لحلول تكنولوجيا المعلومات للمؤسسات، منصات النفع العام العالمية، إنتاج الفيديو التعليمي، وتطبيقات الويب الحديثة.",
     },
     tabs: {
@@ -749,8 +749,8 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
     },
     pillar1: {
       badge: "المحور 01 • منصة الويب الرئيسية",
-      title: "منصات الويب والابتكار المدني",
-      subtitle: "أدوات رقمية مستقلة وبرمجيات مفتوحة المصدر مصممة للانتشار العالمي والموثوقية العالية والأثر الإنساني الحقيقي.",
+      title: "تطبيقات ومواقع وألعاب",
+      subtitle: "أدوات خاصة صممتها وطورتها بنفسي، من جداول المواعيد والأدلة إلى الألعاب.",
       featuredBadge: "المنصة الرئيسية",
       nomineeBadge: "🏆 مرشح لجائزة WSA 2026",
       languagesBadge: "101 لغة • 252 منطقة",

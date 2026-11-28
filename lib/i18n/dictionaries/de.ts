@@ -4,7 +4,7 @@ export const de: PortfolioDictionary = {
   "nav": {
     "home": "Startseite",
     "about": "Über mich",
-    "projects": "Gebaut",
+    "projects": "Apps",
     "blog": "Blog",
     "notes": "Notizen",
     "certificates": "Zertifikate",

@@ -29,7 +29,7 @@ export const SEARCH_ITEMS: SearchItem[] = [
   },
   {
     id: "nav-projects",
-    title: "Projects & Side Work",
+    title: "Apps",
     description: "Enterprise milestones, side projects, video editing, and web applications",
     category: "Navigation",
     href: "/apps",
