@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowLeft, Download } from "lucide-react";
 import { useLanguage } from "@/components/language-context";
 import { PendlerAndroidSection } from "@/components/public/projects/pendler-android";
+import { DishesBeforeKissesAndroidSection } from "@/components/public/projects/dishes-before-kisses-android";
 import { Time2GoAndroidSection } from "@/components/public/projects/time2go-android";
 import { DOWNLOADS_DATA } from "@/lib/i18n/dictionaries/downloads-data";
 
@@ -22,6 +23,7 @@ export function DownloadsPage() {
           <p className="mx-auto max-w-xl text-sm sm:text-base leading-relaxed text-muted-foreground">{d.intro}</p>
         </header>
 
+        <DishesBeforeKissesAndroidSection detailsHref="/apps#dishes-before-kisses" />
         <PendlerAndroidSection detailsHref="/apps/pendler" />
         <div className="space-y-3">
           <Link href="/apps/time2go" className="block text-center font-mono text-xs uppercase tracking-wider text-primary font-semibold hover:underline">
