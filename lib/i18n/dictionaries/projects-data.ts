@@ -89,7 +89,7 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
     header: {
       badge: "Portfolio & Impact",
       title: "Apps",
-      description: "A showcase of enterprise IT troubleshooting, high-impact non-profit platforms, educational video production, and modern web applications.",
+      description: "Apps, websites and games I have built, alongside IT work projects and video production.",
     },
     tabs: {
       all: "All Pillars",
@@ -98,7 +98,7 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
       video: "Video Production",
     },
     pillar1: {
-      badge: "Pillar 01 • Flagship Web Platform",
+      badge: "Pillar 01 • My Own Work",
       title: "Apps, Websites & Games",
       subtitle: "My own tools, designed and built from scratch, from timetables and guides to games.",
       featuredBadge: "Featured Platform",
@@ -217,9 +217,9 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
   },
   sk: {
     header: {
-      badge: "Portfólio a Dopad",
+      badge: "Portfólio a dopad",
       title: "Aplikácie",
-      description: "Prehľad riešení podnikovej IT infraštruktúry, neziskových platforiem s globálnym dosahom, tvorby edukačných videí a moderných webových aplikácií.",
+      description: "Aplikácie, weby a hry, ktoré som vytvoril, spolu s pracovnými projektmi v IT a video produkciou.",
     },
     tabs: {
       all: "Všetky oblasti",
@@ -228,7 +228,7 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
       video: "Video produkcia",
     },
     pillar1: {
-      badge: "Oblasť 01 • Vlajková webová platforma",
+      badge: "Oblasť 01 • Vlastná tvorba",
       title: "Aplikácie, weby a hry",
       subtitle: "Vlastné nástroje, ktoré som navrhol a vyvinul, od cestovných poriadkov a sprievodcov až po hry.",
       featuredBadge: "Vlajkový projekt",
@@ -349,7 +349,7 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
     header: {
       badge: "Portfolio & Wirkung",
       title: "Apps",
-      description: "Ein Überblick über IT-Infrastrukturprojekte, globale Non-Profit-Plattformen, Lehrvideoproduktionen und moderne Webanwendungen.",
+      description: "Apps, Websites und Spiele, die ich entwickelt habe, dazu berufliche IT-Projekte und Videoproduktion.",
     },
     tabs: {
       all: "Alle Säulen",
@@ -358,7 +358,7 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
       video: "Videoproduktion",
     },
     pillar1: {
-      badge: "Säule 01 • Flaggschiff-Webplattform",
+      badge: "Säule 01 • Eigene Projekte",
       title: "Apps, Websites & Spiele",
       subtitle: "Eigene Tools, selbst entworfen und entwickelt, von Fahrplänen und Ratgebern bis hin zu Spielen.",
       featuredBadge: "Flaggschiff-Projekt",
@@ -479,7 +479,7 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
     header: {
       badge: "実績 & インパクト",
       title: "アプリ",
-      description: "エンタープライズIT運用、高信頼性非営利プラットフォーム、教育動画制作、モダンWeb開発の実績紹介。",
+      description: "自分で開発したアプリ、Webサイト、ゲームと、IT業務のプロジェクトや動画制作の紹介。",
     },
     tabs: {
       all: "全分野",
@@ -488,7 +488,7 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
       video: "動画制作",
     },
     pillar1: {
-      badge: "領域 01 • フラッグシップWebプラットフォーム",
+      badge: "領域 01 • 自作プロジェクト",
       title: "アプリ・Webサイト・ゲーム",
       subtitle: "時刻表やガイドからゲームまで、自分で設計・開発したオリジナルのツール。",
       featuredBadge: "注目プラットフォーム",
@@ -609,7 +609,7 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
     header: {
       badge: "Portfolio & Impact",
       title: "Applications",
-      description: "Une vitrine de solutions informatiques d'entreprise, de plateformes non lucratives à fort impact, de vidéos pédagogiques et d'applications web modernes.",
+      description: "Les applications, sites web et jeux que j'ai créés, ainsi que mes projets informatiques professionnels et ma production vidéo.",
     },
     tabs: {
       all: "Tous les piliers",
@@ -618,7 +618,7 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
       video: "Production Vidéo",
     },
     pillar1: {
-      badge: "Pilier 01 • Plateforme Web Phare",
+      badge: "Pilier 01 • Mes créations",
       title: "Applications, sites web & jeux",
       subtitle: "Mes propres outils, conçus et développés de A à Z, des horaires et guides jusqu'aux jeux.",
       featuredBadge: "Projet Phare",
@@ -739,7 +739,7 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
     header: {
       badge: "معرض الأعمال والأثر",
       title: "التطبيقات",
-      description: "استعراض لحلول تكنولوجيا المعلومات للمؤسسات، منصات النفع العام العالمية، إنتاج الفيديو التعليمي، وتطبيقات الويب الحديثة.",
+      description: "التطبيقات والمواقع والألعاب التي صممتها، إلى جانب مشاريع العمل في تكنولوجيا المعلومات وإنتاج الفيديو.",
     },
     tabs: {
       all: "جميع المحاور",
@@ -748,7 +748,7 @@ export const PROJECTS_DATA: Record<PortfolioLocale, LocalizedProjectsData> = {
       video: "إنتاج الفيديو",
     },
     pillar1: {
-      badge: "المحور 01 • منصة الويب الرئيسية",
+      badge: "المحور 01 • أعمالي الخاصة",
       title: "تطبيقات ومواقع وألعاب",
       subtitle: "أدوات خاصة صممتها وطورتها بنفسي، من جداول المواعيد والأدلة إلى الألعاب.",
       featuredBadge: "المنصة الرئيسية",
